@@ -1,6 +1,5 @@
-Welcome to the cheap-web-hosting- wiki!
 Cheap Web Hosting
-Best  Providers | today everyone is talking about making money from the internet. The growth in the online world is like never before. And now everyone want to make his business presence and wants to visible his business on every search engine .so before entering in this online world you need to have a website first which should be useful for your user and search engine too. So as we all know that two essential thing needs to appear online. One domain name and a fast and cheap web hosting. 
+Best [cheap web hosting ](https://expertdigitalcare.com/cheap-web-hosting/) Providers | today everyone is talking about making money from the internet. The growth in the online world is like never before. And now everyone want to make his business presence and wants to visible his business on every search engine .so before entering in this online world you need to have a website first which should be useful for your user and search engine too. So as we all know that two essential thing needs to appear online. One domain name and a fast and cheap web hosting. 
 One of the most frequently asked questions when it comes to building a website is why one needs a website. To begin with, a website is a powerful marketing tool. For many business organizations and companies, it is the only source of running the business. If done properly, a well-built website plays a major role in brand growth and development.
 The idea of building a great website revolves around functionality, design, and hosting. Where many businesses and brand hire services of video animation company to make the web interface interactive and attention-capturing, getting a physical location for your website in the landscapes of the internet is the core necessity.
 What is Web Hosting?
@@ -13,7 +12,7 @@ This type of hosting provides you with complete control over the server on which
 In Virtual Private Server, you share the same server with other clients, but the web hosts allocate different segment of the server for your website needs and requirements. This provides you with reserved computing and memory space and power. VPS hosting is an excellent option for medium-sized businesses that have rapidly developed sites.
 •	WordPress hosting
 WordPress hosting is a type of web hosting designed especially for the WordPress site owners. In managed WordPress hosting all the aspects and features of running a WordPress site is administered by the service provider. Factors like security, speed, uptime, updates, and scalability are some of the technical aspects that you no longer have to worry about in WordPress hosting. The fastest WordPress hosting has all the necessary plugins, page builders, developer tools, and optimized site configuration.
-The best  services are low cost and beginner-friendly, which comes with easy and simple installation and improved customer support.
+The [best wordpress hosting](https://expertdigitalcare.com/cheap-web-hosting/) services are low cost and beginner-friendly, which comes with easy and simple installation and improved customer support.
 Considerations for a good web hosting plan
 The basic aspects of a hosting plan provided by some of the best yet cheapest web hosting site are mentioned below
 •	Disk space
